@@ -1,7 +1,7 @@
-<h1 align="center">[Seu Nome]</h1>
+<h1 align="center">Hannah Isabelly</h1>
 
 <p align="center">
-  Estudante de Técnico em Guia de Turismo | Iniciando em Desenvolvimento de Software
+  Estudante de Técnico em Guia de Turismo | Estudando e inciando em Desenvolvimento Front-end
 </p>
 
 <p align="center">
@@ -52,12 +52,12 @@
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=[seu-usuario]&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[seu-usuario]&layout=compact&theme=default&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=github.com/forhannah&show_icons=true&theme=default&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=github.com/forhannah&layout=compact&theme=default&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[seu-usuario]&theme=default&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=github.com/forhannah&theme=default&hide_border=true" />
 </p>
 
 - ⚡ Fun fact: ...
