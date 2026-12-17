@@ -47,18 +47,3 @@
 - **CSS:** Flexbox, CSS Grid, seletor `:nth-child` e estilização de um HTML já pronto
 - **Boas práticas:** documentação de projetos com README
 
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=github.com/forhannah&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=github.com/forhannah&layout=compact&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=github.com/forhannah&theme=default&hide_border=true" />
-</p>
-
-- ⚡ Fun fact: ...
--->
