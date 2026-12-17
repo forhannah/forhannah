@@ -18,7 +18,6 @@
 
 - Objetivo: unir **turismo e tecnologia**
 - Em estudo: Técnico em Guia de Turismo, lógica de programação, Java, HTML, CSS e Flexbox
--  [Cidade, Estado]
 
 ---
 
