@@ -1,7 +1,7 @@
 <h1 align="center">Hannah Isabelly</h1>
 
 <p align="center">
-  Estudante de Técnico em Guia de Turismo | Estudando e inciando em Desenvolvimento Front-end
+  Estudante de Técnico em Guia de Turismo | Estudando e iniciando em Desenvolvimento Front-end
 </p>
 
 <p align="center">
